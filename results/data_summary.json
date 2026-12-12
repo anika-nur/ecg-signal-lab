@@ -1,0 +1,19 @@
+{
+  "dataset": "PTB-XL 1.0.3",
+  "sample_rate_hz": 100,
+  "records": 21388,
+  "failed_records": [],
+  "split_counts": {
+    "train": 17084,
+    "validation": 2146,
+    "test": 2158
+  },
+  "class_counts": {
+    "NORM": 9514,
+    "MI": 5469,
+    "STTC": 5235,
+    "CD": 4898,
+    "HYP": 2649
+  },
+  "patient_overlap": false
+}

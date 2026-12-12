@@ -1,0 +1,17 @@
+{
+  "dataset": "PTB-XL 1.0.3",
+  "sampling_rate_hz": 100,
+  "seed": 42,
+  "folds": {
+    "train": "1-8",
+    "validation": 9,
+    "test": 10
+  },
+  "epochs_requested": 8,
+  "best_cnn_epoch": 6,
+  "batch_size": 128,
+  "python": "3.12.10",
+  "torch": "2.15.0",
+  "scikit_learn": "1.10.0",
+  "wfdb": "6.3.0"
+}

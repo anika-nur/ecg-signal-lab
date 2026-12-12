@@ -1,0 +1,17 @@
+{
+  "method": "Paired patient bootstrap on held-out test fold, 95% percentile intervals",
+  "requested_repeats": 500,
+  "valid_repeats": 500,
+  "feature_baseline_macro_pr_auc_ci": [
+    0.6247689245345039,
+    0.6683175387858049
+  ],
+  "ecg_cnn_macro_pr_auc_ci": [
+    0.7474925893019827,
+    0.7826957690221684
+  ],
+  "cnn_minus_baseline_macro_pr_auc_ci": [
+    0.09892146224574523,
+    0.14003407622277514
+  ]
+}
