@@ -1,5 +1,7 @@
 # ECG Signal Lab
 
+[**Open the live interactive dashboard**](https://anika-ecg-signal-lab.streamlit.app/)
+
 An end-to-end portfolio project for analyzing 12-lead ECG time series and comparing a transparent feature-based baseline with a compact convolutional neural network. The experiment uses **real PTB-XL v1.0.3 recordings**, the dataset's official patient-separated folds, and a held-out test set. The [interactive dashboard](app.py) lets you inspect selected test records and both models' scores.
 
 ![Lead II before and after filtering](results/signal_processing.png)
